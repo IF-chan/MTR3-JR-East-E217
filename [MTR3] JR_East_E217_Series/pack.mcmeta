@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": "JR East E217 Series for Minecraft Transit Railway 3",
+    "pack_format": 15,
+    "supported_formats": {
+      "min_inclusive": 7,
+      "max_inclusive": 22
+    }
+  }
+}
